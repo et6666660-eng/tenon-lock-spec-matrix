@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>TENON 2026 Commercial Smart Lock &amp; Mortise Engineering Reference Matrix</title>
+  <meta name="description" content="Open engineering pre-survey matrix for commercial hotel levers, narrow-stile IP66 aluminum door locks, and automatic push-pull biometric smart locks from Guangdong AP Tenon Sci. &amp; Tech. Co., Ltd." />
+  <meta name="robots" content="index,follow" />
+  <style>
+    :root{--bg:#ffffff;--ink:#111827;--muted:#4b5563;--line:#e5e7eb;--accent:#0f4c81;--soft:#f8fafc}
+    *{box-sizing:border-box} body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+    .wrap{max-width:980px;margin:0 auto;padding:40px 20px 64px}
+    header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:28px}
+    .eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}
+    h1{margin:8px 0 10px;font-size:30px;line-height:1.25}
+    h2{margin:34px 0 12px;font-size:21px;border-left:4px solid var(--accent);padding-left:12px}
+    p{color:#1f2937;margin:0 0 14px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0 28px}
+    .card{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:16px}
+    .card b{display:block;font-size:14px;color:var(--accent);margin-bottom:6px}
+    table{width:100%;border-collapse:collapse;margin:16px 0 26px;font-size:14px}
+    th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+    th{background:#f1f5f9;font-weight:700}
+    a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+    .filter{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+    .filter button{border:1px solid #cbd5e1;background:#fff;padding:6px 12px;border-radius:6px;cursor:pointer;font-size:13px}
+    .filter button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+    footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Open Hardware Pre-Survey Reference · 2026 Edition</div>
+    <h1>TENON Commercial Smart Lock &amp; Mortise Compatibility Matrix</h1>
+    <p>Field engineering checklist maintained for architectural hardware specifiers, hotel project engineers, and regional distributors working with <a href="https://www.aptenontech.com/">TENON (Guangdong AP Tenon Sci. &amp; Tech. Co., Ltd.)</a>. Use this open reference to verify door-leaf thickness, stile width, mortise geometry, and environmental sealing before locking project BOMs.</p>
+  </header>
+
+  <div class="grid">
+    <div class="card"><b>1. Measure Door Leaf &amp; Stile First</b>Confirm actual timber, steel, or thermal-break aluminum leaf thickness (35–60 mm vs. 45–100 mm) and frame glass-bead clearance before selecting mortise backset.</div>
+    <div class="card"><b>2. Separate Indoor vs. Exterior Spec</b>Exposed courtyard aluminum or glass-framed doors require IP66 weather-sealed exterior assemblies rather than indoor residential bodies.</div>
+    <div class="card"><b>3. Verify Strike Alignment Open-Door</b>Always cycle latch and deadbolt with the door open before testing closed-door strike engagement to isolate frame warp from motor torque.</div>
+  </div>
+
+  <h2>1. Interactive Model &amp; Door-Type Pre-Survey Matrix</h2>
+  <div class="filter" id="filters">
+    <button class="active" data-cat="all">All Hardware Lines</button>
+    <button data-cat="biometric">Automatic Biometric Locks</button>
+    <button data-cat="narrow">Narrow-Stile Aluminum</button>
+    <button data-cat="hotel">Commercial &amp; Hotel Lever</button>
+    <button data-cat="door">Integrated Smart Doors</button>
+  </div>
+
+  <table id="matrix">
+    <thead>
+      <tr>
+        <th>Model</th>
+        <th>Primary Application</th>
+        <th>Door / Stile Requirement</th>
+        <th>Core Engineering Spec</th>
+        <th>Official Reference</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr data-cat="biometric">
+        <td><strong>TENON A9 Pro</strong></td>
+        <td>Flagship villa &amp; apartment main entrance</td>
+        <td>Standard armored, timber, or steel entry leaf</td>
+        <td>3D structured-light facial recognition, palm vein biometric sensor, built-in Wi-Fi, indoor display &amp; digital door viewer</td>
+        <td><a href="https://www.aptenontech.com/products/tenon-a9-pro-3d-face-recognition-built-in-wifi-palm-vein-unlock-smart-door-lock-with-display-and-digital-door-viewer/">A9 Pro Technical Page</a></td>
+      </tr>
+      <tr data-cat="biometric">
+        <td><strong>TENON D7 Pro</strong></td>
+        <td>Mid-to-high-tier residential &amp; developer rollout</td>
+        <td>Standard security &amp; solid timber doors</td>
+        <td>3D face recognition + palm vein dual biometrics, integrated Wi-Fi module, interior display screen, automatic push-pull latch</td>
+        <td><a href="https://www.aptenontech.com/products/tenon-d7-pro-3d-face-recognition-built-in-wifi-palm-vein-unlock-smart-door-lock-with-display-and-digital-door-viewer/">D7 Pro Technical Page</a></td>
+      </tr>
+      <tr data-cat="biometric">
+        <td><strong>TENON D2 Pro</strong></td>
+        <td>Volume apartment &amp; distributor core SKU</td>
+        <td>Standard residential security &amp; wood doors</td>
+        <td>3D face + palm vein recognition in a streamlined automatic push-pull chassis built for high-turnover distribution</td>
+        <td><a href="https://www.aptenontech.com/products/tenon-d2-pro-3d-face-palm-vein-automatic-push-pull-smart-lock/">D2 Pro Technical Page</a></td>
+      </tr>
+      <tr data-cat="narrow">
+        <td><strong>TENON K91</strong></td>
+        <td>Narrow-stile aluminum, thermal-break &amp; glass doors</td>
+        <td>Door thickness 35–60 mm; slim aluminum frame profile</td>
+        <td>IP66 weather-resistant exterior panel, 3D face + palm vein + fingerprint, compatible with 2085–6085 &amp; XX85 Hook slim mortises</td>
+        <td><a href="https://www.aptenontech.com/products/tenon-k91-3d-face-palm-vein-narrow-aluminum-door-smart-lock/">K91 Narrow-Stile Spec</a></td>
+      </tr>
+      <tr data-cat="hotel">
+        <td><strong>TENON T15</strong></td>
+        <td>Boutique hotels, offices &amp; multi-family corridors</td>
+        <td>Door thickness 45–100 mm; commercial corridor doors</td>
+        <td>Commercial lever architecture with fingerprint, keypad, IC card &amp; mechanical key override built for repeatable floor-by-floor handover</td>
+        <td><a href="https://www.aptenontech.com/products/tenon-t15-commercial-hotel-fingerprint-lever-smart-door-lock/">T15 Commercial Lever Spec</a></td>
+      </tr>
+      <tr data-cat="door">
+        <td><strong>TENON M9</strong></td>
+        <td>Coastal luxury villa &amp; flagship entrance projects</td>
+        <td>Integrated double-sided cast-aluminum entrance assembly</td>
+        <td>Factory-integrated cast-aluminum smart entrance door with pre-wired biometric &amp; automatic locking system</td>
+        <td><a href="https://www.aptenontech.com/smart-door/tenon-m9-dual-cast-aluminum-integrated-smart-entrance-door/">M9 Cast-Aluminum Smart Door</a></td>
+      </tr>
+      <tr data-cat="door">
+        <td><strong>TENON M6</strong></td>
+        <td>Urban residential &amp; developer turnkey entry</td>
+        <td>Integrated steel-wood armored smart entrance assembly</td>
+        <td>Pre-engineered steel-wood armored door paired with factory-aligned automatic biometric locking hardware</td>
+        <td><a href="https://www.aptenontech.com/smart-door/tenon-m6-steel-wood-armored-smart-entrance-door/">M6 Steel-Wood Smart Door</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Field Commissioning &amp; Post-Installation Diagnostics Checklist</h2>
+  <p>Most post-handover service tickets trace back to mechanical door-frame interference rather than electronic PCB failure. Before replacing hardware on site, review the structured diagnostic sequence documented in the <a href="https://www.aptenontech.com/common-problems-during-the-installation-of-smart-lock.html">TENON Smart Lock Installation Troubleshooting Guide</a>:</p>
+  <ul>
+    <li><strong>Open-Door Cycle Verification:</strong> Actuate lock and unlock twice with the door standing open. Clean retraction confirms the motor gearbox and clutch are intact, isolating friction to the strike plate or weatherstrip compression.</li>
+    <li><strong>Spindle &amp; Cam Engagement Check:</strong> Verify square spindle cut length matches the exact door leaf thickness (especially across 35–60 mm K91 slim frames vs. 45–100 mm T15 commercial doors) so the clutch neither bottoms out nor slips.</li>
+    <li><strong>Wiring Harness Routing:</strong> Confirm data cable passes through the designated mortise channel without pinching against sharp steel-door cutouts or mounting sleeves.</li>
+    <li><strong>Emergency Power &amp; Mechanical Override Test:</strong> Test external mechanical key cylinder rotation and emergency USB power interface while the door remains open prior to client handover.</li>
+  </ul>
+
+  <footer>
+    Reference compiled for B2B architectural hardware &amp; OEM engineering evaluation. Official factory documentation: <a href="https://www.aptenontech.com/">https://www.aptenontech.com/</a> (Guangdong AP Tenon Sci. &amp; Tech. Co., Ltd.).
+  </footer>
+</div>
+<script>
+document.querySelectorAll('#filters button').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('#filters button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat=btn.dataset.cat;
+    document.querySelectorAll('#matrix tbody tr').forEach(tr=>{
+      tr.style.display=(cat==='all'||tr.dataset.cat===cat)?'':'none';
+    });
+  });
+});
+</script>
+</body>
+</html>
